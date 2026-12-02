@@ -14,11 +14,11 @@ x install lacy
 
 ## Code insight
 
-Total: **12,195** lines of code across **49** files in the top 5 languages.
+Total: **12,268** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Sh | 6,761 | 1,332 | 973 | 24 |
+| Sh | 6,834 | 1,336 | 980 | 24 |
 | Bash | 1,678 | 242 | 307 | 9 |
 | Zsh | 1,226 | 352 | 238 | 8 |
 | Fish | 997 | 169 | 134 | 7 |
@@ -32,27 +32,27 @@ Total: **12,195** lines of code across **49** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.8.29` (2026-10-18)
-- **Last commit**: 2026-11-30
+- **Latest**: `v1.9.0` (2026-12-02)
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 31 · **Forks**: 3 · **Open issues**: 14 · **Contributors**: 3
+- **Stars**: 31 · **Forks**: 3 · **Open issues**: 15 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 61 · **Open PRs**: 3 · **Closed issues**: 14 · **Open issues**: 0 · **Commits**: 296
+- **Releases**: 62 · **Merged PRs**: 63 · **Open PRs**: 3 · **Closed issues**: 15 · **Open issues**: 0 · **Commits**: 299
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 4 | 2 | 0 | 0 | 4 |
-| last60d | 2026-10-02 | 1 | 10 | 3 | 3 | 0 | 12 |
-| 90d | 2026-09-02 | 9 | 18 | 3 | 3 | 0 | 33 |
-| last180d | 2026-06-04 | 9 | 19 | 3 | 3 | 0 | 36 |
-| 360d | 2025-12-06 | 61 | 61 | 3 | 13 | 0 | 265 |
-| last720d | 2024-12-11 | 61 | 61 | 3 | 13 | 0 | 296 |
+| 30d | 2026-11-02 | 1 | 6 | 2 | 1 | 0 | 7 |
+| last60d | 2026-10-03 | 2 | 12 | 3 | 4 | 0 | 15 |
+| 90d | 2026-09-03 | 10 | 20 | 3 | 4 | 0 | 36 |
+| last180d | 2026-06-05 | 10 | 21 | 3 | 4 | 0 | 39 |
+| 360d | 2025-12-07 | 62 | 63 | 3 | 14 | 0 | 268 |
+| last720d | 2024-12-12 | 62 | 63 | 3 | 14 | 0 | 299 |
 
 ## Distribution status
 
@@ -71,4 +71,4 @@ Install metadata for lacy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:06:43Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T20:48:56Z._
