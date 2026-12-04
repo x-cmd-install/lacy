@@ -32,6 +32,17 @@
     - srylax+nixpkgs@srylax.dev
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: lacy
+  visiblename: lacy
+  version: 0.7.1
+  origversion: null
+  status: newest
+  summary: Fast magical cd alternative for lacy terminal navigators
+  maintainers:
+    - srylax+nixpkgs@srylax.dev
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: lacy
   visiblename: lacy
