@@ -47,12 +47,12 @@ Total: **12,268** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 5 | 1 | 1 | 0 | 7 |
-| last60d | 2026-10-13 | 2 | 10 | 3 | 3 | 0 | 13 |
-| 90d | 2026-09-13 | 10 | 20 | 3 | 4 | 0 | 36 |
-| last180d | 2026-06-15 | 10 | 21 | 3 | 4 | 0 | 39 |
-| 360d | 2025-12-17 | 62 | 63 | 3 | 14 | 0 | 268 |
-| last720d | 2024-12-22 | 62 | 63 | 3 | 14 | 0 | 299 |
+| 30d | 2026-11-13 | 1 | 5 | 1 | 1 | 0 | 7 |
+| last60d | 2026-10-14 | 2 | 10 | 3 | 3 | 0 | 8 |
+| 90d | 2026-09-14 | 10 | 19 | 3 | 4 | 0 | 27 |
+| last180d | 2026-06-16 | 10 | 21 | 3 | 4 | 0 | 39 |
+| 360d | 2025-12-18 | 62 | 63 | 3 | 14 | 0 | 268 |
+| last720d | 2024-12-23 | 62 | 63 | 3 | 14 | 0 | 299 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for lacy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:09:48Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T12:28:09Z._
