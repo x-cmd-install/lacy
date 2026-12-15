@@ -47,20 +47,12 @@ Total: **12,268** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 5 | 1 | 1 | 0 | 7 |
-| last60d | 2026-10-15 | 2 | 8 | 3 | 2 | 0 | 8 |
-| 90d | 2026-09-15 | 9 | 18 | 3 | 4 | 0 | 27 |
-| last180d | 2026-06-17 | 10 | 21 | 3 | 4 | 0 | 39 |
-| 360d | 2025-12-19 | 62 | 63 | 3 | 14 | 0 | 268 |
-| last720d | 2024-12-24 | 62 | 63 | 3 | 14 | 0 | 299 |
-
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/lacy). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.7.1` | ✅ latest |
+| 30d | 2026-11-15 | 1 | 5 | 1 | 1 | 0 | 7 |
+| last60d | 2026-10-16 | 2 | 8 | 3 | 2 | 0 | 8 |
+| 90d | 2026-09-16 | 6 | 18 | 3 | 4 | 0 | 27 |
+| last180d | 2026-06-18 | 10 | 21 | 3 | 4 | 0 | 39 |
+| 360d | 2025-12-20 | 62 | 63 | 3 | 14 | 0 | 268 |
+| last720d | 2024-12-25 | 62 | 63 | 3 | 14 | 0 | 299 |
 
 ## Improve this data
 
@@ -71,4 +63,4 @@ Install metadata for lacy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:12:11Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:03:21Z._
