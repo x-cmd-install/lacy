@@ -1,3 +1,14 @@
+- repo: nix_unstable
+  srcname: lacy
+  visiblename: lacy
+  version: 0.7.1
+  origversion: null
+  status: newest
+  summary: Fast magical cd alternative for lacy terminal navigators
+  maintainers:
+    - srylax+nixpkgs@srylax.dev
+  licenses:
+    - MIT
 - repo: aur
   srcname: lacy
   binname: lacy
@@ -43,14 +54,15 @@
     - srylax+nixpkgs@srylax.dev
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: vaur
   srcname: lacy
+  binname: lacy
   visiblename: lacy
-  version: 0.7.1
-  origversion: null
-  status: newest
+  version: v0.7.1
+  origversion: v0.7.1-1
+  status: outdated
   summary: Fast magical cd alternative for lacy terminal navigators
   maintainers:
-    - srylax+nixpkgs@srylax.dev
+    - pheenty@aur
   licenses:
     - MIT
